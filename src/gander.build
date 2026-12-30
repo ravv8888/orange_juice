@@ -1,0 +1,2 @@
+c_headers = ["bits.h", "open_link.h", "file_dialog.h", "shell.h"];
+output = "gander";

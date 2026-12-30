@@ -1,0 +1,2 @@
+c_headers = ["bits.h"];
+output = "gander-cli";
