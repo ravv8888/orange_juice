@@ -19,10 +19,11 @@ An icon for a desktop shortcut: `src/icon.png`.
 
 ## Gander: from the terminal
 
+
+
     bin/gander examples/pond.swf          # an ActionScript 3 game (source: examples/Pond.as)
     bin/gander examples/eggs.swf          # an ActionScript 1 game
     bin/gander movie.swf --scale 2
-
 The ready-made programs in `bin` are for Linux x86-64 with glibc 2.38 or newer.
 
 | Option | Meaning |
