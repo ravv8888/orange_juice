@@ -1,3 +1,7 @@
+<img width="256" height="256" alt="icon" src="https://github.com/user-attachments/assets/47f791fb-8e3c-446f-a17c-a04cd26ea58d" />
+
+
+
 # Orange Juice and Gander
 
 A Flash movie (SWF) player written in the [Goose](https://github.com/aardappel/goose) language,
@@ -18,8 +22,6 @@ You can also name a movie right away: `bin/orange-juice movie.swf`. It takes the
 An icon for a desktop shortcut: `src/icon.png`.
 
 ## Gander: from the terminal
-
-
 
     bin/gander examples/pond.swf          # an ActionScript 3 game (source: examples/Pond.as)
     bin/gander examples/eggs.swf          # an ActionScript 1 game
